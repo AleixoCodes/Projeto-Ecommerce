@@ -1,0 +1,17 @@
+# Environments
+.env
+.venv
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# dbt artifacts
+**/target
+**/dbt_packages
+**/logs
+
+# IDE
+.idea/
+.vscode/
