@@ -1,9 +1,8 @@
 # Environments
 .env
-.env
-.venv
 .venv/
-venv/
+**/venv/
+**/env/
 
 # Python cache
 __pycache__/
